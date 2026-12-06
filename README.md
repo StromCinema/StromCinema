@@ -30,6 +30,7 @@ No subscriptions. No middleman. No unnecessary hardware.
 Your library. Your hardware. Your cinema.
 
 📺 Available Platforms
+=====================================
 
 StrømCinema currently supports:
 
