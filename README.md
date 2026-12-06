@@ -1,5 +1,5 @@
 
-STRØM CINEMA for Windows  -  version 0.1.0
+STRØM CINEMA for Windows, Android, Tizen and LG webOS  -  version 0.2.0
 =====================================
 
 Strøm Cinema is a movie shelf with a built-in server and mpv playback. The same
@@ -19,80 +19,101 @@ program also serves your library to the Strøm Android TV app on your network.
 
 
 
-StrømCinema 0.1.0 – First Public Release
-Welcome to the first public release of StrømCinema!
+StrømCinema 0.2.0 – Live Audio, Windows Installer & Smoother TVs
+StrømCinema 0.2.0 brings live audio conversion for Samsung and LG TVs, a proper Windows installer with everything included, faster subtitles and a smoother experience on TVs.
 
-StrømCinema is available for Windows, Android TV and Samsung Tizen TVs.
+Your library. Your hardware. No middleman.
 
-Windows Installation
-Watch the installation guide
+StrømCinema is available for:
 
-Download Strom_0.1.0-win32-x64.zip.
+Windows
+Android TV / Google TV
+Samsung Tizen TVs
+LG webOS TVs (IPK package)
+✨ What's new in 0.2.0
+Live audio conversion (Samsung & LG)
+Films with DTS, DTS-HD MA, TrueHD and other audio formats that the TV can't play now play straight away. You don't have to convert anything first.
 
-Extract the ZIP file.
-
-Open the folder and run strom.exe.
-
+The server leaves the video untouched (same picture quality) and converts only the audio to Dolby Digital 5.1.
+Playback starts within a few seconds, from the beginning or from where you left off.
+Seeking and changing audio tracks work during playback.
+Audio the TV already supports (Dolby Digital, Dolby Digital Plus / Atmos, AAC) is still played directly.
+Windows installer
+New Strom-Setup-0.2.0.exe: one installer with everything included, so mpv and FFmpeg no longer need to be downloaded separately.
+Start menu shortcut, optional desktop shortcut and an option to start Strøm with Windows so your TVs always find the server.
+Adds a Windows Firewall rule so the TVs on your home network can reach the server.
+Installing a newer version updates Strøm in place. Your settings and library are kept.
+Subtitles
+Embedded text subtitles (SRT) now appear within seconds, even for large films. Previously the first load could take minutes.
+Samsung: fixed embedded subtitles not starting or showing the wrong track (e.g. "English" playing the Forced track) in films with many subtitle tracks.
+Samsung: two-line subtitles keep their line break, and subtitles are limited to 70 % of the screen width.
+A subtitle or audio track picked during playback is now remembered: the film card shows it and it is used again on Resume.
+Samsung Tizen
+Faster, smoother navigation: less work per key press and smaller covers (500 × 750) to decode.
+Holding an arrow key no longer makes the shelf lag behind.
+Smoother start-up intro.
+LG webOS
+The video player is now fully in English.
+The Back button now works inside the app (no more "Do you want to exit the app?" pop-up).
+Live audio conversion for DTS / TrueHD (see above).
+Same performance and subtitle improvements as on Samsung.
+Server
+Each live stream is logged in detail, which makes bug reports easier.
+Covers are now downloaded in a smaller size for TVs.
+1. Windows Installation
+Download Strom-Setup-0.2.0.exe.
+Run it and follow the steps.
+Keep "Let the TVs on my home network reach the Strøm server" ticked.
+Start Strøm from the Start menu.
 Note: Windows Defender or SmartScreen may show a warning because the application is currently unsigned. Select More info → Run anyway if prompted.
+
+Upgrading from 0.1.0 (ZIP version): close the old Strøm, then run the installer. Your settings and library are kept. Afterwards you can delete the old ZIP folder.
+
+TVs can't find the server? Make sure your home network is set to Private in Windows (Settings → Network & internet).
 
 2. First-time Setup
 When launching StrømCinema for the first time:
 
 Add your movie and TV series folders.
-
 Select the correct content type (Movies or TV Series).
-
 Add your TMDB API key or token to enable posters, artwork and metadata.
-
-Configure your desktop player (mpv) and audio passthrough if needed.
-
+Configure audio passthrough if needed (mpv is already included).
 Customise your preferred settings.
-
-Click Save when finished. Your library is ready!
+Click Save when finished.
+Your library is ready!
 
 3. Android TV / Google TV Installation
-You can install StrømCinema using Downloader or a web browser.
+You can install StrømCinema using Downloader or a compatible web browser.
 
 Install Downloader or a compatible browser.
-
 Enable Install unknown apps in Android TV settings.
-
-Open the download link:
-
-Download StrømCinema APK
-
+Open the download link: Download StrømCinema APK
 Download and install the APK.
-
 Open StrømCinema and enjoy!
-
 4. Samsung Tizen TV Installation
-StrømCinema now also includes a Samsung Tizen .wgt installation package.
-
 Download the .wgt file and follow the Tizen installation instructions to install StrømCinema on your compatible Samsung TV.
 
+Dolby Atmos tip: to get Dolby Digital Plus / Atmos to your soundbar or receiver, set the TV to Settings → Sound → Expert Settings → Digital Output Audio Format → Dolby Digital+ (2019 models) or Auto (2020 and later), and connect the soundbar or receiver with HDMI ARC.
+
+5. LG webOS TV Installation
+Download the .ipk package and follow the LG webOS installation instructions for your compatible TV.
+
+The LG webOS version is still in a testing stage. Live audio conversion for DTS / TrueHD is included but has not yet been confirmed on a real LG TV. Feedback from LG owners is very welcome!
+
+Known Limitations
+Picture-based subtitles (PGS / VobSub), common on Blu-ray rips, are not yet shown on Samsung and LG. Text subtitles (SRT) work. PGS support is planned.
+Converted audio is Dolby Digital 5.1. Atmos and 7.1 from TrueHD / DTS tracks become 5.1. Dolby Digital Plus (Atmos) tracks play directly with Atmos.
+A long jump during live conversion takes a few seconds while the new position is prepared.
+LG webOS: live audio conversion is not yet tested on real LG hardware.
+Behaviour may vary depending on your TV model and media file.
+Third-party software
+The Windows installer includes mpv and FFmpeg (GPL). Their licence files are installed with StrømCinema, and their source code is available from their projects.
+
 Thank You!
-
-Thank you for trying StrømCinema 0.1.0!
-
-This is the first public release, and feedback, suggestions and bug reports are always welcome.
+Thank you for all the feedback since 0.1.0 – it shaped this release.
+Bug reports and suggestions are always welcome.
 
 Enjoy your cinema! 🍿
-
-
-CLEANING UP / RESETTING
------------------------
-Close Strøm first.
-
-  - Delete trickplay\ or converted\       : safe, they are made again when
-                                            needed.
-  - Delete data\tv-posters\               : posters are downloaded again
-                                            from TMDB when needed.
-  - Delete data\tv-progress.json          : forgets all resume positions.
-  - Delete data\tv-metadata.json          : titles and posters are looked up
-                                            at TMDB again.
-  - Delete strom-config.json              : resets all settings, including
-                                            your folders and TMDB key.
-  - Delete the whole %APPDATA%\Strom      : completely fresh start.
 
 
 
