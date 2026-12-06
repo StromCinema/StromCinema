@@ -125,7 +125,8 @@ TVs can't find your server?
 -Make sure your Windows network profile is set to Private:
 -Settings → Network & internet → Network properties.
 
-2. First-Time Setup
+First-Time Setup
+=====================================
 
 When launching StrømCinema for the first time:
 -Add your movie and TV series folders.
@@ -175,33 +176,26 @@ Please note: The LG webOS version is currently in testing. Live audio conversion
 Feedback from LG TV owners is especially welcome!
 
 ⚠️ Known Limitations
+=====================================
 
 A few things to be aware of:
 
 Subtitle support
-
 Text-based subtitles (SRT) are supported.
 
 Image-based subtitles (PGS / VobSub), commonly found in Blu-ray rips, are not yet supported on Samsung and LG TVs.
-
 PGS support is planned.
 
 Audio conversion
-
 Converted audio is Dolby Digital 5.1.
-
 TrueHD and DTS 7.1 audio will be converted to 5.1.
-
 Atmos metadata from TrueHD is not preserved during conversion.
-
 Dolby Digital Plus / Atmos tracks that the TV supports are passed through directly.
 
 Live conversion
 
 Seeking over large distances during live audio conversion may take a few seconds while the new playback position is prepared.
-
 LG webOS
-
 Live audio conversion has not yet been verified on physical LG TV hardware.
 
 Behaviour may vary depending on TV model and media file.
